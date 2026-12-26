@@ -1,0 +1,21 @@
+Field,What to confirm,Offer A,Offer B
+Scope,Finished assembly or hose only,Finished assembly,Hose only
+Drawing and revision,Attach the approved drawing reference,EX-01 rev B,EX-01 rev B
+Bore,Inside diameter and units,Per EX-01 rev B,Per EX-01 rev B
+Construction,Liner braid and cover,Per EX-01 rev B,Per EX-01 rev B
+End A,Connection family size material and orientation,Per detail A,Excluded
+End B,Connection family size material and orientation,Per detail B,Excluded
+Length,Value and units,1000 mm,1000 mm
+Length reference,Label the two measuring points on the sketch,Overall per drawing,Cut length
+Elbow orientation,Angle and viewing direction or reason inapplicable,N/A - both straight,Unknown
+Service conditions,Medium temperature pressure and duty for engineering review,Under review,Under review
+Evidence,Agreed test records and acceptance criteria,Pending,Pending
+Quantity,Order size and unit,100 pcs,100 pcs
+Delivery basis,Named location trade term and edition,Buyer warehouse as defined in RFQ,Buyer warehouse as defined in RFQ
+Currency,Quote currency,USD,USD
+Unit price,Per item at requested quantity,15.00,11.00
+One-time costs,Amount and trigger for tooling or setup,0 confirmed,0 confirmed
+Per-shipment costs,Freight packing and other charges per release,Included,Included
+Delivery timing,Lead time and clock start,After drawing approval,After deposit
+Payment,Deposit balance and due dates,Per RFQ,Per RFQ
+Validity,Quote expiry date,Pending,Pending
